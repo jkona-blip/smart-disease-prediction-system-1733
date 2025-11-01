@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Patient Info</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header><h1>Patient Information</h1></header>
+  <main>
+    <input id="pname" placeholder="Full Name" required><br>
+    <input id="page" placeholder="Age" type="number" required><br>
+    <select id="pgender">
+      <option value="">Select Gender</option>
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+    </select><br><br>
+    <button onclick="savePatient()">Next</button>
+  </main>
+</body>
+</html>
